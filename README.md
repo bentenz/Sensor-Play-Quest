@@ -32,6 +32,30 @@ Supaya aplikasi ini bisa jalan lancar tanpa error waktu proses *build*, pastikan
 
 ---
 
+## 📥 Langkah Awal: Mengunduh Proyek dari GitHub
+
+Sebelum Anda bisa membuka dan menjalankan aplikasi ini, Anda harus mengunduh kode sumber (*source code*) proyek ini terlebih dahulu. Silakan pilih salah satu cara di bawah ini:
+
+### Opsi A: Unduh ZIP (Sangat Mudah untuk Pemula)
+1. Di bagian atas halaman GitHub repository ini, klik tombol **Code** yang berwarna hijau.
+2. Pilih **Download ZIP**.
+3. Setelah file `.zip` selesai diunduh, ekstrak file tersebut ke folder yang Anda inginkan di komputer Anda (misalnya di folder `Documents` atau `Projects`).
+
+### Opsi B: Menggunakan Git Clone (Direkomendasikan)
+Jika Anda sudah menginstal Git di komputer Anda, silakan ikuti langkah berikut:
+1. Buka Terminal (macOS/Linux) atau Command Prompt/PowerShell (Windows).
+2. Arahkan ke folder tempat Anda ingin menyimpan proyek ini.
+3. Jalankan perintah kloning berikut:
+   ```bash
+   git clone https://github.com/bentenz/Sensor-Play-Quest.git
+   ```
+4. Masuk ke direktori hasil kloning:
+   ```bash
+   cd Sensor-Play-Quest
+   ```
+
+---
+
 ## 💻 Cara Menjalankan Aplikasi di Berbagai IDE
 
 ### 1. Pakai Android Studio (Sangat Direkomendasikan)
