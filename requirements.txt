@@ -1,0 +1,25 @@
+# SensoryPlayQuest-Native System & Development Requirements
+
+# 1. Java Development Kit (JDK)
+JDK_VERSION=17
+
+# 2. Build & Gradle Configuration
+GRADLE_VERSION=8.10.2
+ANDROID_GRADLE_PLUGIN_VERSION=8.7.3
+KOTLIN_VERSION=2.1.0
+
+# 3. Android SDK Specifications
+MIN_SDK=26 (Android 8.0 Oreo)
+TARGET_SDK=35 (Android 15)
+COMPILE_SDK=35
+
+# 4. Core Libraries & Frameworks
+UI_FRAMEWORK=Jetpack Compose (Compose BOM 2024.12.01)
+MATERIAL_VERSION=Material 3
+NAVIGATION_COMPONENT=androidx.navigation:navigation-compose:2.8.5
+DATASTORE_PREFERENCES=androidx.datastore:datastore-preferences:1.1.1
+SPLASHSCREEN_LIBRARY=androidx.core:core-splashscreen:1.0.1
+
+# 5. Device Permissions Required
+PERMISSION_VIBRATE=android.permission.VIBRATE (Umpan balik sensorik)
+PERMISSION_RECORD_AUDIO=android.permission.RECORD_AUDIO (Untuk masa mendatang / voice input)
